@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AI Sound Notifier</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 680px;
+      margin: 60px auto;
+      padding: 0 24px;
+      color: #222;
+      line-height: 1.7;
+    }
+    h1 { font-size: 24px; margin-bottom: 4px; }
+    .meta { color: #888; font-size: 14px; margin-bottom: 40px; }
+    h2 { font-size: 16px; margin-top: 32px; }
+    p { margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">AI Sound Notifier &nbsp;·&nbsp; Last updated: 2026-08-28</p>
+
+  <h2>Overview</h2>
+  <p>AI Sound Notifier is a Chrome extension that plays a sound when ChatGPT or Claude finishes generating a response. It operates entirely within your browser and does not collect, store, or transmit any data of any kind.</p>
+
+  <h2>Data Collection</h2>
+  <p>This extension collects <strong>no data</strong>. Specifically:</p>
+  <ul>
+    <li>No personal information is collected.</li>
+    <li>No browsing history or activity is recorded.</li>
+    <li>No network requests are made by this extension to any external server.</li>
+    <li>No cookies or local storage are used.</li>
+  </ul>
+
+  <h2>How It Works</h2>
+  <p>The extension intercepts streaming API responses from ChatGPT and Claude solely to detect when a response has finished generating. The content of those responses is never read, stored, or transmitted — only the presence of a completion signal (<code>data: [DONE]</code> or <code>message_stop</code>) is checked, locally and in real time.</p>
+
+  <h2>Permissions</h2>
+  <p>The extension requests only the <code>activeTab</code> permission, which is the minimum required to inject audio playback into the active tab.</p>
+
+  <h2>Third Parties</h2>
+  <p>No data is shared with any third party. The extension has no analytics, no ads, and no remote configuration.</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions, please open an issue on the GitHub repository.</p>
+</body>
+</html>
